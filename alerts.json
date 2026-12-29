@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "itemQuery": "bone block",
+      "itemName": "bone_block",
+      "supply": [
+        {
+          "enabled": true,
+          "severity": "high",
+          "unitsListedBelow": 4000
+        }
+      ],
+      "volume": [
+        {
+          "enabled": true,
+          "severity": "high",
+          "volumePerDayAbove": 400000000
+        }
+      ],
+      "basePrice": [
+        {
+          "enabled": true,
+          "severity": "high",
+          "stackPriceAbove": 150000
+        },
+        {
+          "enabled": true,
+          "severity": "critical",
+          "stackPriceAbove": 500000
+        }
+      ],
+      "averagePrice": [
+        {
+          "enabled": true,
+          "severity": "high",
+          "period": "7d",
+          "aboveAveragePercent": 20
+        }
+      ]
+    }
+  ]
+}

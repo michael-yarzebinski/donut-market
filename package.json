@@ -1,0 +1,15 @@
+{
+  "name": "donut-market",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Watch Donut SMP stack prices from donut.auction and alert on Discord.",
+  "scripts": {
+    "start": "node src/index.js",
+    "once": "node src/index.js --once",
+    "test-discord": "node src/index.js --test-discord"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

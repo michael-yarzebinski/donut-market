@@ -1,0 +1,5 @@
+{
+  "pollMinutes": 5,
+  "cooldownMinutes": 60,
+  "discordWebhookUrl": ""
+}
