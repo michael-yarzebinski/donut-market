@@ -46,7 +46,7 @@ Leave the window open, or run `npm start` from a terminal that stays up. This do
 
 ## GitHub Actions
 
-The public repo can run the same one-shot check every 5 minutes.
+The public repo can run the same one-shot check every 5 minutes, and also when `master` is pushed.
 
 1. Push this project to `https://github.com/michael-yarzebinski/donut-market`.
 2. In the repo, open **Settings → Secrets and variables → Actions** and add `DISCORD_WEBHOOK_URL`.
